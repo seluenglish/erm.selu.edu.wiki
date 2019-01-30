@@ -5,6 +5,8 @@ Old server: `147.174.1.33`
 
 New server: `147.174.3.208`
 
+Repository of old PHP-based Ruskin site before rewriting in Javascript: https://github.com/GarthKiepper/Ruskin/
+
 ## Services
 Before we migrated to the new server, we used Apache as our webserver. We now use Nginx.
  * MongoDB
@@ -41,3 +43,14 @@ For example, if we execute `pm2 list` we can see that PM2 is running our applica
 └──────────┴────┴─────────┴──────┴───────┴────────┴─────────┴────────┴─────┴───────────┴───────────┴──────────┘
  Use `pm2 show <id|name>` to get more details about an app
 ```
+
+## Deployment
+There are two scripts used for deployment. These are intended to be executed from your local machine and aid in deploying to the server.
+
+`copy_files_to_gen.bash`
+
+https://github.com/GarthKiepper/Ruskin/blob/master/_Resources/Scripts/copy_files_to_gen.bash
+
+`upload_to_server.bash`
+
+https://github.com/GarthKiepper/Ruskin/blob/master/_Resources/Scripts/upload_to_server.bash
