@@ -1,4 +1,3 @@
-# Server documentation
 This page is intended for SELU IT staff and future developers/maintainers of the `english.selu.edu` website.
 
 Old server: `147.174.1.33`
