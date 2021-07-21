@@ -14,9 +14,9 @@ Before we migrated to the new server, we used Apache as our webserver. We now us
  * PM2
 
 ### Important folders
-Web root for nginx: `/home/webmaster/web-root`
+Web root for nginx: `/home/webmaster/ruskin-stuffs/web-root`
 
-Web root for pm2: `/home/webmaster/search`
+Web root for pm2: `/home/webmaster/ruskin-stuffs/search`
 
 ### PM2
 The new Ruskin website is built using Javascript. It is run using PM2. If you are not aware, PM2 is similar to Nginx and its ability to route requests to services. In our case, PM2 has our Ruskin site run using Node.
