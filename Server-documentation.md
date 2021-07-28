@@ -43,6 +43,40 @@ For example, if we execute `pm2 list` we can see that PM2 is running our applica
  Use `pm2 show <id|name>` to get more details about an app
 ```
 
+## Check Status
+In the terminal, run the following command: <br/>
+``` $ systemctl status ```
+
+```
+Output: 
+● erm.selu.edu
+    State: running
+     Jobs: 0 queued
+   Failed: 0 units
+    Since: Tue 2021-06-29 10:35:17 CDT; 3 weeks 6 days ago
+    more ...
+```
+If the ` State ` is degraded, then run the following commands to list the ` Failed ` units: <br />
+```$ systemctl --failed ```
+
+It displays:
+```
+  UNIT                     LOAD   ACTIVE SUB    DESCRIPTION
+● mongod.service           loaded failed failed High-performance, schema-free document-oriented database
+● rh-php70-php-fpm.service loaded failed failed The PHP FastCGI Process Manager
+
+LOAD   = Reflects whether the unit definition was properly loaded.
+ACTIVE = The high-level unit activation state, i.e. generalization of SUB.
+SUB    = The low-level unit activation state, values depend on unit type.
+
+2 loaded units listed. Pass --all to see loaded but inactive units, too.
+To show all installed unit files use 'systemctl list-unit-files'.
+
+```
+For the ` webmaster `:
+Run the following command in the terminal: <br />
+```$ systemctl reset-failed ```
+
 ## Deployment
 There are two scripts used for deployment. These are intended to be executed from your local machine and aid in deploying to the server.
 
